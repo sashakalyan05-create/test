@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой первый сайт на хостинге</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+        h1 { color: #333; }
+        p { color: #666; }
+    </style>
+</head>
+<body>
+    <h1>Я уеду и не вернусь!!</h1>
+    <p>Это моя вторая веб-страница, загруженная на хостинг через FTP.</p>
+    <p>Ха <span id="date"></span> — из дурдома не вернусь!</p>
+
+    <script>
+        document.getElementById('date').textContent = new Date().toLocaleDateString('ru-RU');
+    </script>
+</body>
+</html>
